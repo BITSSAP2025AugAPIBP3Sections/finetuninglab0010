@@ -1,0 +1,25 @@
+{
+  "submission_id": "VoxQuery-STT-S01",
+  "project": "VoxQuery",
+  "task": "Post-ASR speech transcript refinement for document-search prompts",
+  "data": {
+    "train": 200,
+    "validation": 30,
+    "additions": 10,
+    "synthetic": true
+  },
+  "workflow": [
+    "baseline",
+    "adapter_a",
+    "error_analysis",
+    "corrected_additions",
+    "adapter_b",
+    "comparison",
+    "report"
+  ],
+  "not_prepopulated": [
+    "trained_adapter_weights",
+    "measured_metrics",
+    "real_audio_samples"
+  ]
+}

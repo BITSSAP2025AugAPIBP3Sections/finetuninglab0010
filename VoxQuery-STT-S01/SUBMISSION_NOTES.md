@@ -1,0 +1,12 @@
+# Submission checklist
+- [ ] Verify MLX-LM model identifier and CLI syntax on Apple Silicon Mac.
+- [ ] Run `python scripts/prepare_data.py`.
+- [ ] Evaluate baseline on validation data.
+- [ ] Train and evaluate Adapter A.
+- [ ] Inspect at least five Adapter A errors.
+- [ ] Review the 10 additions; do not train on validation rows.
+- [ ] Train Adapter B from the same original base model.
+- [ ] Evaluate Adapter B and generate comparison.
+- [ ] Complete REPORT.md using actual measured results.
+- [ ] Do not invent metrics or claim training completed if it did not.
+- [ ] Commit only this submission folder; exclude virtual environments, model downloads and local adapter weights unless instructor requests them.

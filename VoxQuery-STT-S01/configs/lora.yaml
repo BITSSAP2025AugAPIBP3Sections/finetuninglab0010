@@ -1,0 +1,12 @@
+model: mlx-community/Qwen3-0.6B-4bit
+train: true
+fine_tune_type: lora
+batch_size: 2
+iters: 300
+learning_rate: 1.0e-5
+max_seq_length: 1024
+grad_checkpoint: true
+steps_per_report: 10
+steps_per_eval: 50
+save_every: 50
+adapter_path: adapters/adapter_a
